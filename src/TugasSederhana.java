@@ -1,9 +1,3 @@
-/**
- * [CLASS ANAK 1]
- * Ini adalah 'concrete class' yang mewarisi (extends) 'Tugas'.
- * Ini seperti class 'Zebra' atau 'Duck' di contoh Anda.
- * * Merepresentasikan tugas biasa tanpa deadline.
- */
 public class TugasSederhana extends Tugas {
 
     /**

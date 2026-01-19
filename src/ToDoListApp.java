@@ -7,11 +7,6 @@ import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
 import java.time.format.DateTimeParseException;
 
-/**
- * Class GUI Utama.
- * * Diperbarui untuk bekerja dengan 'ArrayList<Tugas>' (tipe induk).
- * GUI tidak perlu tahu jenis tugas apa yang sedang ditampilkannya.
- */
 public class ToDoListApp extends JFrame {
 
     // --- Relasi Komposisi ---
@@ -57,8 +52,8 @@ public class ToDoListApp extends JFrame {
         addButton.setFont(buttonFont);
         toggleButton.setFont(buttonFont);
         removeButton.setFont(buttonFont);
-        addButton.setBackground(new Color(70, 130, 180));
-        addButton.setForeground(Color.WHITE);
+        addButton.setBackground(new Color(0, 0, 225));
+        addButton.setForeground(Color.BLUE);
 
         // 4. Tata Letak (Layout) Komponen
         JPanel inputPanel = new JPanel(new GridBagLayout());

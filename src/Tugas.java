@@ -1,16 +1,7 @@
 import java.time.LocalDate;
 
-/**
- * [CLASS INDUK ABSTRAK]
- * Ini adalah 'abstract class' yang menjadi dasar untuk semua jenis tugas.
- * Ini seperti class 'Animal' pada contoh Anda.
- * * Class ini tidak bisa dibuat objeknya secara langsung (new Tugas()),
- * tapi harus di-extend oleh class anaknya.
- */
 public abstract class Tugas {
 
-    // 'protected' berarti atribut ini private,
-    // tapi bisa diakses oleh class anak (TugasSederhana, TugasDeadline)
     protected String description;
     protected boolean isCompleted;
     protected LocalDate dateCreated;
@@ -44,14 +35,7 @@ public abstract class Tugas {
         isCompleted = completed;
     }
 
-    // --- METODE ABSTRAK UNTUK POLIMORFISME ---
-    /**
-     * Ini adalah inti dari Polimorfisme, mirip 'Swim()' atau 'run()' di contoh Anda.
-     * * Kita 'override' method toString() dari class Object,
-     * dan kita paksa (abstract) semua class anak untuk
-     * menyediakan implementasi mereka sendiri.
-     * * JList akan secara otomatis memanggil method ini.
-     */
+
     @Override
     public abstract String toString();
 }

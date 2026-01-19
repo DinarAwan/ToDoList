@@ -1,12 +1,6 @@
 import java.time.LocalDate;
 import java.util.ArrayList;
 
-/**
- * Class ini mengelola logika bisnis (menambah, menghapus, mengubah) daftar tugas.
- * * Diperbarui untuk menggunakan Polimorfisme:
- * - 'tasks' sekarang adalah 'ArrayList<Tugas>',
- * yang bisa menampung 'TugasSederhana' dan 'TugasDeadline'.
- */
 public class TaskList {
 
     // --- Relasi Komposisi ---
@@ -20,29 +14,19 @@ public class TaskList {
         tasks = new ArrayList<>();
     }
 
-    /**
-     * [LOGIKA UTAMA]
-     * Metode ini sekarang bertugas menentukan OBJEK MANA yang akan dibuat.
-     * Ini disebut "Factory Method" sederhana.
-     */
     public void addTask(String description, LocalDate deadline) {
         Tugas newTask; // Deklarasikan sebagai tipe Induk
 
         if (deadline == null) {
-            // Jika tidak ada deadline, buat objek Anak 1
             newTask = new TugasSederhana(description);
         } else {
-            // Jika ada deadline, buat objek Anak 2
             newTask = new TugasDeadline(description, deadline);
         }
 
         tasks.add(newTask); // ArrayList<Tugas> bisa menerima keduanya
     }
 
-    /**
-     * Menghapus task dari daftar berdasarkan indeksnya.
-     * (Tidak perlu diubah, logika tetap sama)
-     */
+
     public void removeTask(int index) {
         if (isValidIndex(index)) {
             tasks.remove(index);
